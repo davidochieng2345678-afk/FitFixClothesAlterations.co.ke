@@ -171,6 +171,7 @@ document.addEventListener("DOMContentLoaded", function() {
             <p class="fitfix-reg">
                 Reg No: BN-B8S6O3PE<br>
                 <span class="fitfix-link">Tap to view our Certificate</span>
+                <br><a href="https://fitfixclothesalterations.co.ke/trust-badges.html" style="color: #D4AF37; text-decoration: underline; font-size: 12px; font-weight: 600; display: inline-block; margin-top: 6px;">View All Trust Badges & Guarantees &rarr;</a>
             </p>
         </a>
         
