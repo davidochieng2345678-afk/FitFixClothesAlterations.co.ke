@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Made to Measure Gallery | FitFix Tailor Nairobi</title>
-<meta name="description" content="Browse our made to measure gallery. Custom suits, shirts and tailoring by FitFix Clothes Alterations, Diamond Plaza, First Floor, Parklands, Nairobi. Call or WhatsApp 0705 728 896.">
-<link rel="canonical" href="https://fitfixclothesalterations.co.ke/gallery/">
+<meta name="description" content="Browse our made to measure gallery. Custom suits, shirts, blazers and tailoring by FitFix Clothes Alterations, Diamond Plaza, First Floor, Parklands, Nairobi. Call or WhatsApp 0705 728 896.">
+<link rel="canonical" href="https://fitfixclothesalterations.co.ke/made-to-measure/gallery/">
 <style>
 :root{
   --ink:#1a1a1a;
@@ -88,17 +88,23 @@ p{margin-bottom:1rem;color:var(--ink)}
 .gallery{
   display:grid;
   grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
-  gap:1rem;
+  gap:1.25rem;
   margin:1.5rem 0 0;
 }
 .gallery figure{margin:0}
+.gallery a{display:block;text-decoration:none;color:inherit;cursor:pointer}
 .gallery img{
   width:100%;height:280px;object-fit:cover;
-  border-radius:var(--radius);background:#eee;cursor:zoom-in;
+  border-radius:var(--radius);background:#eee;
   transition:transform .18s ease, box-shadow .18s ease;
 }
-.gallery img:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.12)}
-.gallery figcaption{font-size:.88rem;color:var(--muted);padding-top:.45rem}
+.gallery a:hover img{
+  transform:translateY(-3px);
+  box-shadow:0 10px 22px rgba(0,0,0,.14);
+}
+.gallery figcaption{font-size:.88rem;color:var(--muted);padding-top:.5rem}
+.gallery figcaption a{display:inline;text-decoration:none;color:var(--muted)}
+.gallery figcaption a:hover{color:var(--ink);text-decoration:underline}
 
 /* ---------- CONTACT ---------- */
 .contact{
@@ -115,18 +121,6 @@ p{margin-bottom:1rem;color:var(--ink)}
 .call{background:var(--dark);color:#fff}
 .mail{background:#fff;color:var(--ink);border:1px solid var(--line)}
 .btns a:hover{opacity:.9}
-
-/* ---------- LIGHTBOX ---------- */
-.lightbox{
-  display:none;position:fixed;inset:0;z-index:900;
-  background:rgba(0,0,0,.92);align-items:center;justify-content:center;padding:1rem;
-}
-.lightbox.open{display:flex}
-.lightbox img{max-width:100%;max-height:88vh;border-radius:6px}
-.lb-close{
-  position:absolute;top:.75rem;right:1rem;
-  font-size:2.2rem;line-height:1;color:#fff;background:none;border:none;cursor:pointer;
-}
 
 /* ---------- FOOTER ---------- */
 .site-footer{background:var(--dark);color:#bbb;font-size:.9rem}
@@ -212,7 +206,7 @@ p{margin-bottom:1rem;color:var(--ink)}
           <li><a href="/made-to-measure/workweek-capsule/">Workweek Capsule</a></li>
           <li><a href="/made-to-measure/capsule-wardrobe/">Capsule Wardrobe</a></li>
           <li><a href="/bespoke-tailoring-services/">Bespoke Tailoring</a></li>
-          <li><a href="/gallery/">Gallery</a></li>
+          <li><a href="/made-to-measure/gallery/">Gallery</a></li>
         </ul>
       </li>
 
@@ -269,26 +263,38 @@ p{margin-bottom:1rem;color:var(--ink)}
     <h1>Made to Measure Gallery</h1>
     <p class="lede">
       A selection of our made to measure work. Every piece is cut and fitted to the
-      individual. Browse the gallery below, then message us to start your own.
+      individual. Tap any image to see that service, or message us to start your own.
     </p>
   </div>
 
   <section class="gallery" aria-label="Made to measure image gallery">
+
+    <!--
+    ==========================================================
+      COPY ONE OF THESE BLOCKS PER IMAGE.
+      Change only 3 things each time:
+
+      1. href      -> the page the image should open
+      2. img src   -> the image address (ImgBB URL or /assets/...)
+      3. alt       -> short description of the garment
+      Also change the caption text between <a>...</a> to match.
+    ==========================================================
+    -->
+
+    <!-- BLAZERS -->
     <figure>
-      <img src="/assets/img/made-to-measure/example-1.jpg"
-           alt="Made to measure suit by FitFix, Nairobi"
-           loading="lazy" width="600" height="600">
-      <figcaption>Made to measure suit</figcaption>
+      <a href="/made-to-measure/blazers/">
+        <img src="https://i.ibb.co/zTvn10Wn/13557e9f55bc1dc495508ee420feef61.jpg"
+             alt="Made to measure blazer by FitFix, Nairobi"
+             loading="lazy" width="600" height="600">
+      </a>
+      <figcaption>
+        <a href="/made-to-measure/blazers/">Made to measure blazer</a>
+      </figcaption>
     </figure>
 
-    <figure>
-      <img src="/assets/img/made-to-measure/example-2.jpg"
-           alt="Custom tailored shirt by FitFix, Nairobi"
-           loading="lazy" width="600" height="600">
-      <figcaption>Custom tailored shirt</figcaption>
-    </figure>
+    <!-- COPY THE BLOCK ABOVE, PASTE BELOW, EDIT 3 THINGS -->
 
-    <!-- Duplicate one <figure> block per additional image -->
   </section>
 
   <section class="contact">
@@ -319,12 +325,6 @@ p{margin-bottom:1rem;color:var(--ink)}
   </div>
 </footer>
 
-<!-- ============ LIGHTBOX ============ -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged image">
-  <button class="lb-close" aria-label="Close">&times;</button>
-  <img src="" alt="" id="lightbox-img">
-</div>
-
 <!-- ============ SCRIPTS ============ -->
 <script>
 (function () {
@@ -347,37 +347,13 @@ p{margin-bottom:1rem;color:var(--ink)}
     });
   });
 
-  /* Lightbox */
-  var lb = document.getElementById("lightbox");
-  var lbImg = document.getElementById("lightbox-img");
-  var closeBtn = lb.querySelector(".lb-close");
-
-  document.querySelectorAll(".gallery img").forEach(function (img) {
-    img.addEventListener("click", function () {
-      lbImg.src = img.src;
-      lbImg.alt = img.alt;
-      lb.classList.add("open");
-      closeBtn.focus();
-    });
-  });
-
-  function closeLb() {
-    lb.classList.remove("open");
-    lbImg.src = "";
-  }
-
-  closeBtn.addEventListener("click", closeLb);
-  lb.addEventListener("click", function (e) {
-    if (e.target === lb) closeLb();
-  });
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && lb.classList.contains("open")) closeLb();
-  });
-
-  /* Year */
+  /* Footer year */
   document.getElementById("yr").textContent = new Date().getFullYear();
 })();
 </script>
 
 </body>
 </html>
+
+
+
