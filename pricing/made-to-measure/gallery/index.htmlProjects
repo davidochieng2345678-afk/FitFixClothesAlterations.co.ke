@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Made to Measure Gallery | FitFix Tailor Nairobi</title>
+  <meta name="description" content="Browse our made to measure gallery — custom tailoring by FitFix Clothes Alterations, Diamond Plaza, First Floor, Parklands, Nairobi.">
+  <link rel="canonical" href="https://fitfixclothesalterations.co.ke/made-to-measure/gallery/">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background: #fff;
+      padding: 1.25rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 1.75rem; margin-bottom: 0.75rem; }
+    h2 { font-size: 1.25rem; margin: 2rem 0 0.75rem; }
+    p { margin-bottom: 1rem; }
+    .intro { color: #555; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .gallery figure { margin: 0; }
+    .gallery img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      display: block;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #eee;
+      transition: opacity 0.2s;
+    }
+    .gallery img:hover { opacity: 0.85; }
+    .gallery figcaption {
+      font-size: 0.9rem;
+      color: #444;
+      padding-top: 0.4rem;
+    }
+    .contact { margin-top: 2rem; }
+    .contact a {
+      display: inline-block;
+      margin: 0.25rem 0.5rem 0.25rem 0;
+      padding: 0.6rem 1.1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn-wa { background: #25D366; color: #fff; }
+    .btn-call { background: #222; color: #fff; }
+    .btn-mail { background: #eee; color: #222; }
+
+    /* Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.9);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 100%;
+      max-height: 90vh;
+      border-radius: 4px;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 1rem;
+      right: 1.25rem;
+      font-size: 2rem;
+      color: #fff;
+      cursor: pointer;
+      background: none;
+      border: none;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- paste your existing site header/nav here -->
+
+  <main>
+    <h1>Made to Measure Gallery</h1>
+
+    <p class="intro">
+      A selection of our made to measure work. Every piece is cut and fitted to the
+      individual — browse the gallery below, then message us to start your own.
+    </p>
+
+    <section class="gallery">
+      <!-- Duplicate one <figure> block per image -->
+      <figure>
+        <img src="/assets/img/made-to-measure/example-1.jpg"
+             alt="Made to measure suit by FitFix, Nairobi"
+             loading="lazy">
+        <figcaption>Made to measure suit</figcaption>
+      </figure>
+
+      <figure>
+        <img src="/assets/img/made-to-measure/example-2.jpg"
+             alt="Custom tailored shirt by FitFix, Nairobi"
+             loading="lazy">
+        <figcaption>Custom tailored shirt</figcaption>
+      </figure>
+
+      <!-- add more <figure> blocks here -->
+    </section>
+
+    <section class="contact">
+      <h2>Get a free quote</h2>
+      <p>
+        Call or WhatsApp <strong>0705 728 896</strong>, or email
+        <strong>davidochieng99@gmail.com</strong>.
+      </p>
+      <a class="btn-wa" href="https://wa.me/254705728896" target="_blank" rel="noopener">WhatsApp us</a>
+      <a class="btn-call" href="tel:+254705728896">Call 0705 728 896</a>
+      <a class="btn-mail" href="mailto:davidochieng99@gmail.com">Email us</a>
+    </section>
+  </main>
+
+  <!-- paste your existing site footer here -->
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <img src="" alt="" id="lightbox-img">
+  </div>
+
+  <script>
+    (function () {
+      var lightbox = document.getElementById('lightbox');
+      var lightboxImg = document.getElementById('lightbox-img');
+      var closeBtn = lightbox.querySelector('.lightbox-close');
+
+      document.querySelectorAll('.gallery img').forEach(function (img) {
+        img.addEventListener('click', function () {
+          lightboxImg.src = img.src;
+          lightboxImg.alt = img.alt;
+          lightbox.classList.add('open');
+        });
+      });
+
+      function close() {
+        lightbox.classList.remove('open');
+        lightboxImg.src = '';
+      }
+
+      closeBtn.addEventListener('click', close);
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) close();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') close();
+      });
+    })();
+  </script>
+
+</body>
+</html>
