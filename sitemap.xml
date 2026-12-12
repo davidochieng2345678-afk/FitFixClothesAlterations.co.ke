@@ -529,6 +529,18 @@
   <changefreq>monthly</changefreq>
   <priority>0.7</priority>
 </url>
-    
+
+    <url>
+  <loc>https://fitfixclothesalterations.co.ke/our-team/</loc>
+  <lastmod>2026-12-12</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.7</priority>
+</url>
+<url>
+  <loc>https://fitfixclothesalterations.co.ke/free-services/</loc>
+  <lastmod>2026-12-12</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+</url>
       
 </urlset>
