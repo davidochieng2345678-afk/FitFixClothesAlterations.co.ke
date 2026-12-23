@@ -183,7 +183,7 @@ document.addEventListener("DOMContentLoaded", function() {
             </p>
             <a href="https://maps.google.com/?q=Diamond+Plaza+Parklands+Nairobi" target="_blank" style="text-decoration: none;">
                 <p class="fitfix-feature-item fitfix-location">
-                    <span>📍</span> Moved to Diamond Plaza Parklands, 1st Floor (Parking Available)
+                    <span>📍</span> Pickup and Drop off Centre, Moved to Diamond Plaza Parklands, 1st Floor (Parking Available)
                 </p>
             </a>
         </div>
